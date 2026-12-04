@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" width="160" height="220">
+  <defs>
+    <linearGradient id="front" x1="0.1" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#4f93d3"/>
+      <stop offset="0.42" stop-color="#2e6fb4"/>
+      <stop offset="1" stop-color="#17457d"/>
+    </linearGradient>
+    <linearGradient id="sideL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dbe7f2"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="sideR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c6d6e5"/>
+      <stop offset="1" stop-color="#eef4f9"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8e4ef"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0b96a"/>
+      <stop offset="0.55" stop-color="#cf9f4f"/>
+      <stop offset="1" stop-color="#b07f36"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#f6d795"/>
+      <stop offset="0.6" stop-color="#e7b971"/>
+      <stop offset="1" stop-color="#c89448"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfeefa"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- 盒身左右白边与顶盖 -->
+  <path d="M20 60 L34 68 L34 208 L20 200 Z" fill="url(#sideL)" stroke="#b9cad9" stroke-width="1"/>
+  <path d="M124 68 L138 60 L138 200 L124 208 Z" fill="url(#sideR)" stroke="#b9cad9" stroke-width="1"/>
+  <path d="M20 60 L80 34 L138 60 L124 68 L34 68 Z" fill="url(#top)" stroke="#b9cad9" stroke-width="1"/>
+  <path d="M20 60 L80 34 L138 60 L128 62 L80 41 L30 62 Z" fill="#ffffff" opacity="0.75"/>
+  <path d="M80 34 L80 41" stroke="#b9cad9" stroke-width="1"/>
+
+  <!-- 正面蓝底 -->
+  <rect x="34" y="68" width="90" height="140" rx="2.5" fill="url(#front)"/>
+  <rect x="34" y="68" width="90" height="140" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.4"/>
+
+  <!-- 顶部文字 -->
+  <text x="79" y="84" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif"
+        font-size="10.5" font-weight="700" fill="#ff6a58" letter-spacing="1.6">粤西特供</text>
+
+  <!-- 主标题 -->
+  <text x="79" y="111" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif"
+        font-size="27" font-weight="900" fill="#0f3560" letter-spacing="2" opacity="0.55" transform="translate(0 1.6)">野生狗奶</text>
+  <text x="79" y="111" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif"
+        font-size="27" font-weight="900" fill="#ffffff" letter-spacing="2">野生狗奶</text>
+  <rect x="52" y="118" width="54" height="2" rx="1" fill="#ffffff" opacity="0.65"/>
+
+  <!-- 草地场景 -->
+  <path d="M37 162 Q54 152 72 156 Q92 150 109 158 Q116 161 120 166 L120 190 L37 190 Z" fill="url(#field)"/>
+  <path d="M37 165 Q56 157 74 161 Q94 155 120 163" fill="none" stroke="#f0d28d" stroke-width="1.1" opacity="0.65"/>
+  <g stroke="#8f672c" stroke-width="1" opacity="0.55" stroke-linecap="round">
+    <path d="M44 185 L47 178"/><path d="M52 187 L54 180"/><path d="M104 184 L107 177"/>
+    <path d="M112 187 L114 180"/><path d="M63 188 L65 182"/>
+  </g>
+
+  <!-- 牛奶飞溅 -->
+  <path d="M102 148 C113 152 119 164 117 178 C116 186 109 190 104 187 C110 179 110 169 103 161 Z" fill="url(#milk)"/>
+  <path d="M106 155 C112 159 114 168 112 174" fill="none" stroke="#cfe3f4" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="115" cy="181" r="2.2" fill="#ffffff"/>
+  <circle cx="110" cy="188" r="1.6" fill="#ffffff"/>
+
+  <!-- 小狗 -->
+  <g>
+    <!-- 尾巴（卷尾） -->
+    <path d="M56 158 C47 154 43 145 49 140 C53 137 58 140 57 145 C56 149 52 150 50 147"
+          fill="none" stroke="#c89448" stroke-width="4.2" stroke-linecap="round"/>
+    <!-- 后腿 -->
+    <path d="M58 174 L57 186 L62 186 L64 175 Z" fill="#d9a85c"/>
+    <!-- 身体 -->
+    <ellipse cx="78" cy="170" rx="19" ry="13" fill="url(#fur)"/>
+    <ellipse cx="78" cy="174" rx="10" ry="9" fill="#fff4dd"/>
+    <!-- 前腿 -->
+    <rect x="70" y="178" width="5.4" height="11" rx="2.4" fill="#eec07a"/>
+    <rect x="81" y="178" width="5.4" height="11" rx="2.4" fill="#f6d795"/>
+    <!-- 胸部白毛 -->
+    <path d="M70 166 Q78 162 85 167 Q82 175 78 176 Q73 174 70 166 Z" fill="#fff8ea"/>
+    <!-- 头 -->
+    <circle cx="68" cy="155" r="11" fill="url(#fur)"/>
+    <!-- 耳朵 -->
+    <path d="M59 150 L53 137 L64 144 Z" fill="#c89448"/>
+    <path d="M76 148 L83 136 L72 143 Z" fill="#c89448"/>
+    <path d="M60 148 L57 141 L63 145 Z" fill="#f0c98c"/>
+    <path d="M75 146 L80 140 L74 144 Z" fill="#f0c98c"/>
+    <!-- 脸部白毛 -->
+    <ellipse cx="69" cy="161" rx="8" ry="6" fill="#fff4dd"/>
+    <ellipse cx="69" cy="157.5" rx="2.2" ry="1.7" fill="#2b2218"/>
+    <!-- 眼睛 -->
+    <circle cx="64.5" cy="152.5" r="1.5" fill="#2b2218"/>
+    <circle cx="73" cy="152" r="1.5" fill="#2b2218"/>
+    <circle cx="64.1" cy="152" r="0.5" fill="#ffffff"/>
+    <circle cx="72.6" cy="151.5" r="0.5" fill="#ffffff"/>
+    <!-- 嘴 -->
+    <path d="M69 159.5 L69 162 M66.5 162 Q69 164.5 71.5 162" fill="none" stroke="#5a4025" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+
+  <!-- 底部白条 -->
+  <rect x="34" y="190" width="90" height="18" fill="#ffffff"/>
+  <rect x="34" y="190" width="90" height="1.4" fill="#dbe6ef"/>
+  <text x="79" y="202" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif"
+        font-size="9.6" font-weight="800" fill="#17457d" letter-spacing="0.5">100% 野生狗奶</text>
+
+  <!-- 高光与阴影 -->
+  <path d="M39 73 L46 73 L46 200 L39 200 Z" fill="#ffffff" opacity="0.12"/>
+  <path d="M118 73 L120 73 L120 200 L118 200 Z" fill="#ffffff" opacity="0.08"/>
+  <rect x="34" y="68" width="90" height="140" rx="2.5" fill="none" stroke="#0d3158" stroke-opacity="0.35" stroke-width="1"/>
+</svg>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#132a31" />
+    <title>别戳！奶蛙在守家</title>
+    <link rel="icon" type="image/webp" href="/src/assets/characters/naiwa.webp" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage">
+        <canvas id="game" width="1200" height="620"></canvas>
+        <div id="danmaku" aria-hidden="true"></div>
+
+        <header id="hud">
+          <div class="hud-left">
+            <div class="mini-logo">别戳！奶蛙在守家</div>
+            <div class="heat-pill" id="heatPill">
+              <span class="heat-label">热度</span>
+              <b id="heatVal">0</b>
+            </div>
+          </div>
+          <div class="hud-mid">
+            <div class="wave-label" id="waveLabel">第 1 / 4 波</div>
+            <button id="advanceWave" class="hud-btn" type="button" hidden>提前迎战</button>
+            <button id="frogSalvo" class="hud-btn frog-salvo" type="button" title="释放所有可用奶蛙技能 (G)" hidden disabled>
+              <span>奶蛙齐放</span><b id="frogSalvoCount">0</b>
+            </button>
+            <div class="archive-status" id="archiveStatus" role="status">入口安全</div>
+          </div>
+          <div class="hud-right">
+            <button id="btnFullscreen" class="hud-btn hud-fullscreen" type="button" title="全屏">全屏</button>
+            <button id="btnSpeed" class="hud-btn" title="切换游戏速度 (F)">1×</button>
+            <button id="btnSound" class="hud-btn" title="音效开关">音效</button>
+            <button id="btnPause" class="hud-btn" title="暂停 (空格)">暂停</button>
+          </div>
+        </header>
+
+        <div id="bossBar" class="boss-bar hidden">
+          <span class="boss-name">巨型奶蛙</span>
+          <div class="boss-track"><i id="bossFill"></i></div>
+          <span id="bossPhase">第一阶段</span>
+        </div>
+
+        <div id="banner" class="banner hidden"></div>
+        <div id="toasts" role="status" aria-live="polite"></div>
+        <div id="placementHint" class="placement-hint" hidden>
+          <div class="placement-copy"><strong id="placementText"></strong><small id="placementDesc" hidden></small></div>
+          <button id="cancelPlacement" type="button">取消放置</button>
+        </div>
+
+        <div id="unitPanel" class="unit-panel hidden"></div>
+        <div id="cardbar" class="cardbar"></div>
+        <div id="cardGhost" class="card-ghost" hidden aria-hidden="true"><img alt="" draggable="false" /></div>
+        <div id="overlay" class="overlay menu-bg"><p class="identity-loading" role="status">正在打开身份入口…</p></div>
+        <div id="achievementNotice" class="achievement-notice" role="status" aria-live="polite" hidden></div>
+      </div>
+    </div>
+    <div id="rotateGate" role="dialog" aria-modal="true" aria-labelledby="rotateTitle">
+      <div class="rotate-phone" aria-hidden="true"><i></i></div>
+      <h2 id="rotateTitle">请横屏游玩</h2>
+      <p>把手机横过来，战场会铺满屏幕，卡牌和技能也更好点。</p>
+      <button id="rotateFullscreen" class="btn btn-primary" type="button">全屏横屏进入</button>
+      <p class="rotate-tip" id="rotateTip">若没有自动旋转，请打开手机的自动旋转开关。</p>
+    </div>
+    <div id="rotateHint">试试横屏或放大窗口，战场会更清楚</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

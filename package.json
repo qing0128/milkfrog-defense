@@ -1,0 +1,21 @@
+{
+  "name": "milkfrog-defense",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "别戳！奶蛙在守家 - 横向多行放置塔防",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test:sim": "esbuild sim/simtest.ts --bundle --platform=node --format=esm --outfile=sim/simtest.mjs && node sim/simtest.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2"
+  }
+}
